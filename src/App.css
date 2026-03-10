@@ -1,0 +1,115 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("./assets/d1f.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* main container card */
+.container{
+  max-width: 900px;
+  margin: 60px auto;
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* title */
+h1{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* search box */
+.search-box{
+  margin-bottom:15px;
+}
+
+.search-box input{
+  padding:8px;
+  width:200px;
+}
+
+/* download button */
+.download{
+  background:#2e7d32;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.download:hover{
+  background:#1b5e20;
+}
+
+/* table style */
+table{
+  width:100%;
+  border-collapse: collapse;
+  margin-top:20px;
+}
+
+th{
+  background:#2e7d32;
+  color:white;
+  padding:10px;
+}
+
+td{
+  padding:10px;
+  text-align:center;
+}
+
+tr:nth-child(even){
+  background:#f2f2f2;
+}
+
+/* buttons */
+.edit{
+  background:#2196f3;
+  color:white;
+  border:none;
+  padding:5px 10px;
+  margin-right:5px;
+  border-radius:5px;
+}
+
+.delete{
+  background:#f44336;
+  color:white;
+  border:none;
+  padding:5px 10px;
+  border-radius:5px;
+}
+form{
+background:#f7f7f7;
+padding:15px;
+border-radius:8px;
+margin-top:15px;
+margin-bottom:15px;
+}
+
+form input{
+padding:8px;
+margin-right:10px;
+margin-bottom:10px;
+}
+
+form button{
+background:#4caf50;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+.table-controls{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin:20px }
